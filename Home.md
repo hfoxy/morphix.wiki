@@ -12,38 +12,37 @@ Morphix uses annotations to describe classes, meaning no additional files or set
 
 ## Including Morphix in your project
 ### Maven
-```<dependency>
-    <groupId>me.hfox</groupId>
-    <artifactId>morphix</artifactId>
-    <version>1.0</version>
-</dependency>```
+    <dependency>
+        <groupId>me.hfox</groupId>
+        <artifactId>morphix</artifactId>
+        <version>1.0</version>
+    </dependency>
 
 ## Example Entity
-```
-@Entity("users")
-public class User {
-
-    private String username;
-    private String email;
-    private String password;
-
-    @CreatedAt
-    @Property("created_at")
-    private Date createdAt;
-
-    @Transient
-    private boolean notStored;
-
-    public User(String username, String email, String password) {
-        this.username = username;
-        this.email = email;
-        this.password = password;
+    @Entity("users")
+    public class User {
+    
+        private String username;
+        private String email;
+        private String password;
+    
+        @CreatedAt
+        @Property("created_at")
+        private Date createdAt;
+    
+        @Transient
+        private boolean notStored;
+    
+        public User(String username, String email, String password) {
+            this.username = username;
+            this.email = email;
+            this.password = password;
+        }
+    
+        @PostDelete
+        public void postDelete() {
+            this.password = null;
+        }
+    
     }
-
-    @PostDelete
-    public void postDelete() {
-        this.password = null;
-    }
-
-}
 ```
