@@ -14,12 +14,21 @@ Morphix uses annotations to describe classes, meaning no additional files or set
 ### Maven
 
 ```xml
+<repository>
+    <id>komp-repo</id>
+    <url>http://repo.kompking.info/nexus/content/groups/public</url>
+</repository>
+```
+
+```xml
 <dependency>
     <groupId>me.hfox</groupId>
     <artifactId>morphix</artifactId>
-    <version>1.0</version>
+    <version>1.1</version>
 </dependency>
 ```
+
+You will also need to add the MongoDB driver as a dependency. Any 2.x version should work.
 
 ## Example Entity
 
