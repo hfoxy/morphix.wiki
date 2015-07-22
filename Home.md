@@ -16,7 +16,7 @@ Morphix uses annotations to describe classes, meaning no additional files or set
 ```xml
 <repository>
     <id>komp-repo</id>
-    <url>http://repo.kompking.info/nexus/content/groups/public</url>
+    <url>http://pomhub.uk/content/groups/public</url>
 </repository>
 ```
 
