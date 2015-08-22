@@ -24,7 +24,7 @@ Morphix uses annotations to describe classes, meaning no additional files or set
 <dependency>
     <groupId>me.hfox</groupId>
     <artifactId>morphix</artifactId>
-    <version>1.6.7</version>
+    <version>1.7.1</version>
 </dependency>
 ```
 
